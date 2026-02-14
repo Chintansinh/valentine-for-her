@@ -69,7 +69,7 @@
     }
 
     #celebration {
-        display: none;
+        
         font-size: clamp(22px, 5vw, 40px);
         color: white;
         margin-top: 30px;
@@ -98,7 +98,7 @@
 </head>
 <body>
 
-    <h1>WILL YOU BE MY VALENTINE? 💖</h1>
+    <h1 id="celebration">WILL YOU BE MY VALENTINE? 💖</h1>
 
     <div class="photo-container">
         <img id="mainPhoto" src="photo1.jpeg">
@@ -109,9 +109,9 @@
         <button id="noBtn">NO 😜</button>
     </div>
 
-    <div id="celebration">
+    <!-- <div id="celebration">
         🎉 YAYYYYY!! BEST VALENTINE EVER 💕 💕 💕
-    </div>
+    </div> -->
 
 <script>
     const noBtn = document.getElementById("noBtn");
@@ -160,7 +160,7 @@
         mainPhoto.src = "photo2.jpeg";
 
         // Show celebration
-        celebration.style.display = "block";
+        celebration.innerHTML = "🎉 YAYYYYY!! BEST VALENTINE EVER 💕 💕 💕";
 
         createConfetti();
     });
